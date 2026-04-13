@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback Express — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1d1d1f; }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin-top: 32px; }
+    .date { color: #6b7280; font-size: 14px; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Feedback Express — Privacy Policy</h1>
+  <p class="date">Last updated: April 2026</p>
+
+  <h2>What Feedback Express does</h2>
+  <p>Feedback Express is a Chrome extension that lets designers and QA teams annotate, edit, and send visual feedback on any web page directly to Linear.</p>
+
+  <h2>What data is collected</h2>
+  <ul>
+    <li><strong>Annotations</strong> — text comments, element selectors, bounding boxes, and computed CSS styles for elements you annotate. Stored locally on your device in <code>chrome.storage.local</code> and IndexedDB.</li>
+    <li><strong>Screenshots</strong> — viewport captures of the pages you annotate. Stored locally on your device. Only uploaded to Linear when you explicitly click "Send to Linear."</li>
+    <li><strong>Design changes</strong> — CSS property diffs (selector, property, old value, new value) for elements you edit in design mode. Stored locally.</li>
+    <li><strong>Linear API key</strong> — if you connect to Linear, your API key is stored in <code>chrome.storage.local</code> (encrypted at rest by Chrome). It is only used to communicate with <code>api.linear.app</code>.</li>
+  </ul>
+
+  <h2>What data is sent externally</h2>
+  <ul>
+    <li><strong>Linear API only</strong> — when you click "Send to Linear," the extension sends the draft (title, description, screenshot, metadata) to <code>https://api.linear.app</code> using your API key. No data is sent to any other external server.</li>
+    <li><strong>No analytics</strong> — Feedback Express does not collect usage analytics, telemetry, or crash reports.</li>
+    <li><strong>No third-party services</strong> — no data is shared with third-party services, ad networks, or tracking tools.</li>
+  </ul>
+
+  <h2>Where data is stored</h2>
+  <ul>
+    <li>All data (annotations, screenshots, design changes, settings) is stored locally on your device using Chrome's <code>chrome.storage.local</code> API and IndexedDB.</li>
+    <li>Data never leaves your device unless you explicitly send it to Linear.</li>
+    <li>You can clear all stored data by uninstalling the extension or using the "Reset" function in the extension.</li>
+  </ul>
+
+  <h2>Permissions used</h2>
+  <ul>
+    <li><code>activeTab</code> — access the current tab to annotate elements</li>
+    <li><code>scripting</code> — inject the annotation overlay into web pages</li>
+    <li><code>storage</code> — persist annotations and settings locally</li>
+    <li><code>nativeMessaging</code> — communicate with the MCP server for AI agent integration</li>
+    <li><code>offscreen</code> — capture and process screenshots</li>
+    <li><code>alarms</code> — schedule deferred tasks</li>
+    <li>Host permission: <code>https://api.linear.app/*</code> — communicate with Linear API only</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For questions about this privacy policy, contact: <a href="mailto:umang@learnline.ai">umang@learnline.ai</a></p>
+
+  <p style="margin-top: 48px; color: #9ca3af; font-size: 12px;">&copy; 2026 Learnline AI. All rights reserved.</p>
+</body>
+</html>
